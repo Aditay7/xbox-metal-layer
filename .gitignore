@@ -1,0 +1,12 @@
+build/
+*.o
+*.a
+*.dylib
+*.dll
+*.lib
+*.pdb
+*.exe
+*.app/
+.DS_Store
+__pycache__/
+*.pyc
